@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B192D"/>
+      <stop offset="100%" stop-color="#20466B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="460" rx="12" fill="url(#bg)"/>
+
+  <g stroke="#8CB7DF" opacity="0.09">
+    <path d="M800 0 L400 460"/>
+    <path d="M880 0 L480 460"/>
+    <path d="M960 0 L560 460"/>
+    <path d="M1040 0 L640 460"/>
+    <path d="M1120 0 L720 460"/>
+    <path d="M1200 0 L800 460"/>
+  </g>
+
+  <rect x="60" y="48" width="70" height="6" fill="#78B9F5"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="60" y="95" font-size="19" letter-spacing="4" fill="#9FC4E8">APPLIED AI RESEARCH / 2026</text>
+
+    <text x="55" y="185" font-size="78" font-weight="bold" fill="#FFFFFF">AI IN MY SEAT</text>
+
+    <text x="60" y="240" font-size="28" fill="#D4E5F6">Exploring the Future of Human Representation</text>
+    <text x="60" y="278" font-size="28" fill="#D4E5F6">in Government Virtual Meetings</text>
+
+    <path d="M60 325 H1140" stroke="#6C8EAF" opacity="0.6"/>
+
+    <text x="60" y="370" font-size="23" font-weight="bold" fill="#FFFFFF">DIA TOREDI</text>
+
+    <text x="60" y="405" font-size="20" fill="#A8C4DE">University of Calgary · Micro-Placement Research</text>
+  </g>
+
+  <g stroke="#80B8ED" stroke-width="2" opacity="0.7" fill="none">
+    <path d="M1030 90 L1120 155 L1060 270 L960 210 Z"/>
+    <path d="M1030 90 L1060 270"/>
+    <path d="M960 210 L1120 155"/>
+  </g>
+
+  <g fill="#80B8ED">
+    <circle cx="1030" cy="90" r="9"/>
+    <circle cx="1120" cy="155" r="9"/>
+    <circle cx="1060" cy="270" r="9"/>
+    <circle cx="960" cy="210" r="9"/>
+  </g>
+</svg>
