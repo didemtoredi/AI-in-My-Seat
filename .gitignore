@@ -1,0 +1,12 @@
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.DS_Store
+*.ipynb
+*.jsonl
+*.pem
+*.key

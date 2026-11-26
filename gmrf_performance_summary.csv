@@ -1,0 +1,3 @@
+configuration,total_tests,matching_actions,action_match_rate,mean_response_time,total_tokens
+Baseline,20,14,70.0,1.3595,11204
+GMRF,20,14,70.0,1.259,14778
