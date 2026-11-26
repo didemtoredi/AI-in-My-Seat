@@ -48,6 +48,29 @@ delegated authority, public trust and human accountability.
 
 ---
 
+
+## Interactive Dashboard Preview
+
+Explore the research prototype through the following dashboard previews.
+
+<div align="center">
+
+<img src="assets/screenshots/dashboard_overview.png" width="100%" alt="Research dashboard overview">
+
+**Research Overview**
+
+</div>
+
+| Meeting Intelligence | Authorization Simulator |
+|:---:|:---:|
+| <img src="assets/screenshots/dashboard_intelligence.png" width="100%"> | <img src="assets/screenshots/dashboard_authorization.png" width="100%"> |
+| **AI Representation Passport** | **Productivity Calculator** |
+| <img src="assets/screenshots/dashboard_passport.png" width="100%"> | <img src="assets/screenshots/dashboard_productivity.png" width="100%"> |
+
+*Research prototype using public research data and fictional scenarios. Productivity estimates are illustrative.*
+
+---
+
 ## Government Meeting Representation Framework
 
 The proposed **GMRF** separates three independent
