@@ -6,7 +6,8 @@ __pycache__/
 .ipynb_checkpoints/
 .streamlit/secrets.toml
 .DS_Store
-*.ipynb
 *.jsonl
 *.pem
 *.key
+
+meetingbank_manual_accuracy_review.csv

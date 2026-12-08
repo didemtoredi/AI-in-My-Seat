@@ -15,7 +15,7 @@
 
 [![Dashboard](https://img.shields.io/badge/Explore_Interactive_Dashboard-173451?style=for-the-badge)](https://ai-in-my-seat.streamlit.app/)
 
-*Restricted access — authorized viewers only.*
+*Dashboard access depends on the current Streamlit sharing settings.*
 
 </div>
 
@@ -125,8 +125,8 @@ MeetingBank and GPT-5.4 mini.
 - 862 transcript segments analyzed.
 - 30 stratified transcript segments evaluated using AI.
 - 117 decisions and action items extracted.
-- 108 supporting quotation fragments matched.
-- 92.31% quotation fragment match rate.
+- 108 of 117 extracted items had matching evidence under fragment-based verification.
+- 92.31% item-level fragment-based evidence match rate.
 
 <div align="center">
 
@@ -207,7 +207,7 @@ interactive demonstrations of AI governance and representation.
 
 [![Launch Dashboard](https://img.shields.io/badge/Launch_Research_Dashboard-2563EB?style=for-the-badge)](https://ai-in-my-seat.streamlit.app/)
 
-*External access requires authorization.*
+*Dashboard availability depends on the current Streamlit sharing settings.*
 
 </div>
 
@@ -262,7 +262,7 @@ and do not represent measured SSC savings.
 
 ## Run Locally
 
-Repository access is required.
+Clone the repository and install the dashboard dependencies.
 
 ```bash
 git clone https://github.com/didemtoredi/AI-in-My-Seat.git
@@ -283,10 +283,23 @@ AI-in-My-Seat/
 │   └── config.toml
 ├── app.py
 ├── requirements.txt
+├── requirements-research.txt
+├── notebooks/
+├── research/
 ├── README.md
 ├── Research visualizations (.png)
 └── Experimental results (.csv)
 ```
+
+## Research Deliverables
+
+- [Final research paper](research/Final_Research_Paper.docx)
+- [Research presentation](research/Research_Presentation.pptx)
+- [Dashboard walkthrough](research/Dashboard_Walkthrough.pdf)
+- [Experimental notebook](notebooks/MeetingBank_Analysis.ipynb)
+
+The notebook contains both experiments. Outputs have been cleared for publication.
+To rerun, install `requirements-research.txt`, obtain MeetingBank through its original provider, and supply your own OpenAI API key when prompted. API calls may incur costs; model availability and results may vary. The dashboard displays historical results and does not call the API.
 
 ## Research Limitations
 

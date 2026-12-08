@@ -1,0 +1,6 @@
+pandas
+numpy
+matplotlib
+datasets
+openai
+jupyter

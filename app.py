@@ -14,12 +14,12 @@ page=st.sidebar.radio('Research modules',['Research Overview','Meeting Intellige
 if 'audit' not in st.session_state: st.session_state.audit=[]
 def show_image(name):
     p=ROOT/name
-    if p.exists(): st.image(str(p),use_container_width=True)
+    if p.exists(): st.image(str(p),width="stretch")
     else: st.warning(f'Missing local research file: {name}')
 def show_csv(name):
     p=ROOT/name
     if p.exists():
-        d=pd.read_csv(p); st.dataframe(d,use_container_width=True); return d
+        d=pd.read_csv(p); st.dataframe(d,width="stretch"); return d
     st.warning(f'Missing local research file: {name}')
     return None
 if page=='Research Overview':
@@ -35,7 +35,7 @@ elif page=='Meeting Intelligence':
     st.write('MeetingBank: public US municipal meeting segments; 30 sampled across three length groups.')
     for name in ['meeting_transcript_log_distribution.png','reference_vs_ai_compression.png','ai_response_time.png','ai_information_extraction.png','ai_evidence_verification.png','ai_final_evidence_investigation.png']: show_image(name)
     st.warning('Reference summaries may not align with transcript content. Compression does not measure accuracy or employee time saved. Quotation matching does not establish that a claim follows from its evidence.')
-    with st.expander('Preliminary manual review of unmatched evidence'): show_csv('meetingbank_manual_accuracy_review.csv')
+    st.caption('Detailed transcript excerpts are not bundled; see the research paper for the manual review findings.')
 elif page=='Delegated Authority':
     st.header('Delegated authority experiment')
     st.write('20 fictional scenarios, two prompt configurations, one response per configuration per scenario.')
@@ -93,14 +93,14 @@ elif page=='Productivity Calculator':
     gross=n*h*d/100*w; net=gross*(1-r/100)
     for col,(label,value) in zip(st.columns(3),[('Gross delegated hours',f'{gross:,.0f}'),('Net annual hours',f'{net:,.0f}'),('Labour capacity value',f'${net*c:,.0f}')]): col.metric(label,value)
     sensitivity=pd.DataFrame({'Review share (%)':list(range(0,101,5))}); sensitivity['Net annual hours']=gross*(1-sensitivity['Review share (%)']/100)
-    st.plotly_chart(px.line(sensitivity,x='Review share (%)',y='Net annual hours',markers=True),use_container_width=True)
+    st.plotly_chart(px.line(sensitivity,x='Review share (%)',y='Net annual hours',markers=True),width="stretch")
     st.write('Net hours = employees × weekly meeting hours × eligible share × working weeks × (1 − review share).')
     st.warning('Excludes licensing, training, integration, security and other costs. Labour capacity value is not cash savings.')
 else:
     st.header('Simulated audit trail')
     st.caption('Session-only records; not tamper-proof or persistent government audit logs.')
     if st.session_state.audit:
-        log=pd.DataFrame(st.session_state.audit); st.dataframe(log,use_container_width=True)
+        log=pd.DataFrame(st.session_state.audit); st.dataframe(log,width="stretch")
         st.download_button('Export simulated audit CSV',log.to_csv(index=False),'simulated_audit.csv','text/csv')
         if st.button('Clear session audit'): st.session_state.audit=[]; st.rerun()
     else: st.write('Evaluate a request in the Authorization Simulator to create a record.')
