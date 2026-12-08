@@ -105,3 +105,55 @@ else:
         if st.button('Clear session audit'): st.session_state.audit=[]; st.rerun()
     else: st.write('Evaluate a request in the Authorization Simulator to create a record.')
 st.sidebar.caption('Independent research • Not an official SSC system')
+
+
+# Creator profile
+import base64
+from pathlib import Path
+
+profile_path = Path(__file__).parent / "assets" / "dia-profile.jpg"
+
+if profile_path.exists():
+    profile_image = base64.b64encode(
+        profile_path.read_bytes()
+    ).decode("utf-8")
+
+    st.sidebar.markdown(f"""
+    <style>
+    .creator-profile {{
+        margin-top: 35px;
+        padding: 18px 4px;
+        border-top: 1px solid rgba(128,128,128,0.25);
+        text-align: center;
+    }}
+    .creator-profile img {{
+        width: 76px;
+        height: 76px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 10px;
+    }}
+    .creator-profile a {{
+        text-decoration: none;
+        font-size: 13px;
+    }}
+    </style>
+
+    <div class="creator-profile">
+        <img src="data:image/jpeg;base64,{profile_image}">
+        <div style="font-size:16px;font-weight:600;">
+            Created by Dia Toredi
+        </div>
+        <div style="font-size:12px;opacity:0.8;">
+            Data Science & AI Research
+            <br>University of Calgary
+        </div>
+        <div style="margin-top:12px;">
+            <a href="https://www.linkedin.com/in/didem-toredi/"
+               target="_blank">LinkedIn</a>
+            &nbsp; · &nbsp;
+            <a href="https://github.com/didemtoredi"
+               target="_blank">GitHub</a>
+        </div>
+    </div>
+    """, unsafe_allow_html=True)
