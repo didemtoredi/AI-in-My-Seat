@@ -293,8 +293,8 @@ AI-in-My-Seat/
 
 ## Research Deliverables
 
-- [Final research paper](research/Final_Research_Paper.docx)
-- [Research presentation](research/Research_Presentation.pptx)
+- [Final research paper](research/Final_Research_Paper.pdf)
+- [Research presentation](research/Research_Presentation.pdf)
 - [Dashboard walkthrough](research/Dashboard_Walkthrough.pdf)
 - [Experimental notebook](notebooks/MeetingBank_Analysis.ipynb)
 
